@@ -6,7 +6,7 @@ Team Members:
 
 Project Part:
 
-1. Project description.
-2. User Interface Mockup.
-3. Object Oriented(OO) design using UML language
-4. Storyboard sequence 
+*  Project description.
+*  User Interface Mockup.
+*  Object Oriented(OO) design using UML language
+*  Storyboard sequence 
