@@ -1,8 +1,8 @@
 Welcome to the CardiacRecorder wiki!
 
 Team Members:
-* Uday Roy
 * Sanjida Mou
+* [Uday Shankar Roy](https://github.com/UdayUSR)
 
 Project Part:
 
