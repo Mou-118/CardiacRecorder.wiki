@@ -6,7 +6,7 @@ Team Members:
 
 Project Part:
 
-*  Project description.
-*  User Interface Mockup.
-*  Object Oriented(OO) design using UML language
-*  Storyboard sequence 
+*  [Project description](https://github.com/Mou-118/CardiacRecorder/wiki/Project-Description)
+*  [User Interface Mockup](https://github.com/Mou-118/CardiacRecorder/wiki/UI-Design)
+*  [Object Oriented(OO) design using UML language](https://github.com/Mou-118/CardiacRecorder/wiki/Object-Oriented(OO)-design-using-UML-language)
+*  [Storyboard sequence](https://github.com/Mou-118/CardiacRecorder/wiki/Story-Board-Sequence)
